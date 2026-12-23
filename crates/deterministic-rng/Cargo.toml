@@ -1,0 +1,31 @@
+[package]
+name = "deterministic-rng"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+homepage.workspace = true
+repository.workspace = true
+publish = false
+description = "Deterministic PCG64DXSM random streams reproducible by seed and stream identity"
+keywords = ["deterministic", "rng", "pcg", "reproducible"]
+categories = ["algorithms"]
+
+[features]
+default = []
+serde = ["dep:serde"]
+sampling = []
+
+[dependencies]
+blake3.workspace = true
+rand_core.workspace = true
+rand_pcg.workspace = true
+serde = { workspace = true, optional = true }
+
+[dev-dependencies]
+bolero.workspace = true
+proptest.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
