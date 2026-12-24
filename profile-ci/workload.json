@@ -1,0 +1,11 @@
+{
+  "binary_name": "profile_replay",
+  "functions": {
+    "profile_replay::main": "workload-entry",
+    "profile_replay::replay_streams": "stream-replay"
+  },
+  "required_label": "stream-replay",
+  "stdout_sha256": "81dd241d6ba4d2cd059e50cc4a97160d201a32f59896c564c5f7cb7d6da50bd6",
+  "work_units": 1048576,
+  "workload_id": "named-stream-replay-v1"
+}
